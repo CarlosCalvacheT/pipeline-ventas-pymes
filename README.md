@@ -40,7 +40,7 @@ Productos únicos:        8
 
 Dashboard construido sobre los datos limpios: **https://public.tableau.com/views/VentasQ12026/VentasQ12026Pymes?:language=es-ES&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link**
 
-![Dashboard](capturas/dashboard.png)
+![Dashboard](capturas/Ventas Q1 2026 _ Pymes.png)
 
 ## Cómo ejecutarlo
 
